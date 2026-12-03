@@ -4,7 +4,7 @@ Tools, links, and fun facts from my streams, so you don’t have to dig through 
 
 ## Notes
 
-- [2026-12-03](notes/2026/2026-12-03.md) — Added 13 Microsoft Edge voices to the Bilibili chat voice picker.
+- [2026-12-03](notes/2026/2026-12-03.md) — Reorganized the LitoMore Live GitHub homepage and started daily stream notes, shared reusable artwork and a stream cover guide, and updated Bilibili chat with 13 new Edge TTS voices and automatic reconnection after sleep.
 
 ## License
 
