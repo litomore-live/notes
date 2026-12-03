@@ -6,7 +6,7 @@ Tools, links, and fun facts from my streams, so you don’t have to dig through 
 
 ## Notes
 
-- [2026-12-03](notes/2026/2026-12-03.md) — Reorganized the LitoMore Live GitHub homepage and started daily stream notes, shared reusable artwork and a stream cover guide, updated Bilibili chat with 13 new Edge TTS voices and automatic reconnection after sleep, and proposed retiring PR label automation in Simple Icons.
+- [2026-12-03](notes/2026/2026-12-03.md) — Reorganized the LitoMore Live GitHub homepage and started daily stream notes, shared reusable artwork and a stream cover guide, and proposed retiring PR label automation in Simple Icons. Bilibili chat gained 13 Edge TTS voices, shorter pauses between voices on macOS, custom readings for names and messages, and automatic reconnection after sleep.
 
 ## License
 
