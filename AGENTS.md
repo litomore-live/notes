@@ -7,8 +7,9 @@ When the user asks to record something from a stream, edit `notes/YYYY/YYYY-MM-D
 - Create the year directory and daily file as needed. Start a new file with `# YYYY-MM-DD`.
 - Whenever you create a daily note, add a relative Markdown link to it under `## Notes` in the root `README.md`. Use the stream date as the link text, for example `[2026-12-03](notes/2026/2026-12-03.md)`.
 - Follow the date link with a brief summary of the full daily note. When the stream covers several main topics, mention each in a short phrase and group related items where helpful. Whenever you edit a daily note, review its README summary and update it if the main topics or takeaways have changed.
-- Give each topic a `##` heading. Read the day's existing note first. Append new bullets under the matching heading, or add a section at the end for a new topic. Preserve earlier entries and their order.
-- Keep each bullet to one takeaway a viewer can use. Condense the conversation and retain exact names, commands, or flags when they matter.
+- Write each note as a short daily report in the streamer's voice. After the date, open with a sentence that sums up what happened on stream.
+- Give each main topic a descriptive `##` heading. In one or two short paragraphs, report what changed or what you learned, and explain what viewers can do with it. Keep exact names, commands, flags, or dimensions when they help a viewer use the result.
+- Read the day's existing report before editing it. Work new details into the matching section, or add a section at the end for a new topic. Preserve earlier facts, sources, and topic order. Refresh the opening sentence when the day's focus changes.
 - When mentioning a feature, link to the source that explains it. Use a relevant link shared in the conversation or look up the specific documentation, release note, or original source. If a source cannot be verified, leave the URL out.
 
 ## Example daily note
@@ -16,7 +17,9 @@ When the user asks to record something from a stream, edit `notes/YYYY/YYYY-MM-D
 ```markdown
 # 2026-12-03
 
-## Git worktrees
+Today I tried a Git worktree so I could switch to a hotfix without putting away my current work.
 
-- Use `git worktree add ../hotfix hotfix` to check out the `hotfix` branch in a separate directory while keeping your current checkout open. [Git worktree documentation](https://git-scm.com/docs/git-worktree)
+## A separate checkout for the hotfix
+
+I ran `git worktree add ../hotfix hotfix` to check out the existing `hotfix` branch in a sibling directory. That left my in-progress edits in the original checkout, ready to pick up after the fix. [Git worktree documentation](https://git-scm.com/docs/git-worktree)
 ```
