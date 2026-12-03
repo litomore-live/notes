@@ -1,3 +1,5 @@
+[![LitoMore Live Notes cover featuring the pixel streamer and an open notebook](covers/repository/notes.webp)](covers/repository/notes.png)
+
 # LitoMore Live Notes
 
 Tools, links, and fun facts from my streams, so you don’t have to dig through the replays.
