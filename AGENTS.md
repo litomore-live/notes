@@ -6,6 +6,7 @@ When the user asks to record something from a stream, edit `notes/YYYY/YYYY-MM-D
 
 - Create the year directory and daily file as needed. Start a new file with `# YYYY-MM-DD`.
 - Whenever you create a daily note, add a relative Markdown link to it under `## Notes` in the root `README.md`. Use the stream date as the link text, for example `[2026-12-03](notes/2026/2026-12-03.md)`.
+- Sort the entries under `## Notes` by stream date, newest first.
 - Follow the date link with a brief summary of the full daily note. When the stream covers several main topics, mention each in a short phrase and group related items where helpful. Whenever you edit a daily note, review its README summary and update it if the main topics or takeaways have changed.
 - Write each note as a short daily report in the streamer's voice. After the date, open with a sentence that sums up what happened on stream.
 - Give each main topic a descriptive `##` heading. In one or two short paragraphs, report what changed or what you learned, and explain what viewers can do with it. Keep exact names, commands, flags, or dimensions when they help a viewer use the result.
