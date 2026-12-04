@@ -2,7 +2,7 @@
 
 # LitoMore Live Notes
 
-Tools, links, and fun facts from my streams, so you don’t have to dig through the replays.
+Tools, links, and fun facts from my streams, so you don't have to dig through the replays.
 
 ## Notes
 

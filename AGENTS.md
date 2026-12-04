@@ -1,6 +1,7 @@
 # Live notes
 
 Write repository content in English, even when the conversation is in another language.
+Use the straight ASCII apostrophe (`'`) for both single quotation marks and apostrophes.
 
 When the user asks to record something from a stream, edit `notes/YYYY/YYYY-MM-DD.md` for the stream date. Use the date given in the conversation, or the user's local date if none is given. Resolve relative dates such as “yesterday” in the user's time zone.
 
