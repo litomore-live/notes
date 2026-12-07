@@ -6,6 +6,7 @@ Tools, links, and fun facts from my streams, so you don't have to dig through th
 
 ## Notes
 
+- [2026-12-07](notes/2026/2026-12-07.md) — Built a local Bilibili speech console to see viewers' current voices and daily change counts alongside their settings. Added visible voice filters and dialect groups to the public website, redesigned the homepage player, and limited recent note titles to one line.
 - [2026-12-06](notes/2026/2026-12-06.md) — Traced why the Simple Icons website and CDN missed 16.40.0 and added an npm availability check after a wait timer. Captured my PR description preferences in a skill and configured the CDN to purge only changed icons after deployment.
 - [2026-12-05](notes/2026/2026-12-05.md) — Reviewed Kando's CLI logging and added Bilibili chat voice selection, locks, and SQLite storage. Moved the picker and notes to litomore.live with sharing cards and a language menu. Set up incremental Copilot translations and bilingual note summaries.
 - [2026-12-04](notes/2026/2026-12-04.md) — Traced why a Shields dependency update credited the merge queue bot and proposed using the GitHub Actions bot as the commit author for Simple Icons updates. Weighed removing `pull_request_target` from DangerJS while keeping warnings visible to reviewers.
