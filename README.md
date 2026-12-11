@@ -6,6 +6,7 @@ Tools, links, and fun facts from my streams, so you don't have to dig through th
 
 ## Notes
 
+- [2026-12-10](notes/2026/2026-12-10.md) — Linked the personal site to the livestream hub and proposed checking brand permissions before submitting Simple Icons logos.
 - [2026-12-09](notes/2026/2026-12-09.md) — Added client-side navigation and lazy-loaded pages to litomore.live while keeping separate static HTML and sharing metadata for each page.
 - [2026-12-07](notes/2026/2026-12-07.md) — Built a local Bilibili speech console to see viewers' current voices and daily change counts alongside their settings. Added visible voice filters and dialect groups to the public website, redesigned the homepage player, and limited recent note titles to one line.
 - [2026-12-06](notes/2026/2026-12-06.md) — Traced why the Simple Icons website and CDN missed 16.40.0 and added an npm availability check after a wait timer. Captured my PR description preferences in a skill and configured the CDN to purge only changed icons after deployment.
