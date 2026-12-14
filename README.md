@@ -6,6 +6,7 @@ Tools, links, and fun facts from my streams, so you don't have to dig through th
 
 ## Notes
 
+- [2026-12-14](notes/2026/2026-12-14.md) — Added per-session Discord sharing controls in Pi and simplified the Agent Discord Presence setup guide. Fixed summaries after interruptions across four agents and set up GitHub Actions for the Node.js and desktop tests. The Bilibili chat reader now plays ready messages while Fish Audio and Edge TTS generate speech.
 - [2026-12-13](notes/2026/2026-12-13.md) — Added per-viewer name and volume controls to the Bilibili chat reader. Built a ChatGPT desktop plugin for Discord Rich Presence and gave the app the same purple robot icon. Made an Await widget that shows Bambu Lab print progress layer by layer.
 - [2026-12-11](notes/2026/2026-12-11.md) — Published English and Simplified Chinese RSS feeds for the stream notes and brought Fish Audio S3 Pro Free to Bilibili chat, with a saved voice library and per-source playback volume controls. Added multi-printer support and status widgets to Bambu Lab Controller for Raycast.
 - [2026-12-10](notes/2026/2026-12-10.md) — Published a skill for reviewing brand terms and proposed checking logo permissions before opening a Simple Icons issue or PR.
