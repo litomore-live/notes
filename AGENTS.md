@@ -9,11 +9,12 @@ When the user asks to record something from a stream, edit `notes/YYYY/YYYY-MM-D
 - Whenever you create a daily note, add a relative Markdown link to it under `## Notes` in the root `README.md`. Use the stream date as the link text, for example `[2026-12-03](notes/2026/2026-12-03.md)`.
 - Sort the entries under `## Notes` by stream date, newest first.
 - Follow the date link with a brief summary of the full daily note. When the stream covers several main topics, mention each in a short phrase and group related items where helpful. Whenever you edit a daily note, review its README summary and update it if the main topics or takeaways have changed.
-- Write as if the streamer were sharing the work with someone who missed the stream. Give each main topic a descriptive `##` heading and one or two short paragraphs.
+- Write as if the streamer were sharing the work with someone who missed the stream. Group changes that contribute to the same feature or solve the same problem under one descriptive `##` heading, even when the work spans several commits or agent sessions. Give topics from the same commit or session separate `##` headings only when they make sense as independent stories.
+- Start each section with one or two short paragraphs. Use `###` subheadings when different aspects of the same topic need separate explanations.
 - When the result is the main story, briefly explain what prompted it and what people can now do. Include an experiment or a step when it explains a decision or is itself worth sharing. Show what prompted that step, what happened, and what it led to, as far as the conversation establishes. Include a command, number, or example when it helps the reader understand or use the result.
 - Write in first person for firsthand observations, decisions, and experiments. Vary the subjects and openings of sentences so they read like someone telling a story. Use direct instructions sparingly when a detail is worth trying. Read the section aloud and check that the reader can see what mattered and why.
 - Attribute thoughts, feelings, and reasons to the streamer only when the streamer expressed them in their own words. Paraphrase faithfully and preserve any uncertainty. When the conversation establishes only what the streamer chose or did, report just that. An action, its outcome, or the agent's explanation cannot establish the streamer's motive. Ask the streamer if important context is missing. Mention agents when that helps a reader understand or reproduce the work.
-- Read the day's existing report before editing it. Work new details into the matching section, or add a section at the end for a new topic. Preserve earlier facts, sources, and topic order. Refresh the opening sentence when the day's focus changes.
+- Read the day's existing report before editing it. Work new details into the matching section and broaden its heading if needed. Add a section at the end only for a new main topic. Preserve earlier facts, sources, and topic order. Refresh the opening sentence when the day's focus changes.
 - When mentioning a feature, link to the source that explains it. Use a relevant link shared in the conversation or look up the specific documentation, release note, or original source. If a source cannot be verified, leave the URL out.
 
 ## Example daily notes
@@ -39,5 +40,5 @@ I added Fish Audio S3 Pro Free to my Bilibili chat reader so I could use a clone
 
 ## A voice library for Bilibili chat
 
-In the local console, a Model ID is enough to look up a voice's name and save it to the voice library. I can set a saved voice as the room default or assign it to a specific viewer. On macOS, the console has separate playback volume controls for system voices, Edge TTS, and Fish Audio. [blivechat-say update](https://github.com/litomore-live/blivechat-say/commit/43f3203fc55588dca9554cd7c0988d5efc5b645e)
+In the local console, a Model ID is enough to look up a voice's name and save it to the voice library. I can set a saved voice as the room default or assign it to a specific viewer. [blivechat-say update](https://github.com/litomore-live/blivechat-say/commit/43f3203fc55588dca9554cd7c0988d5efc5b645e)
 ```
