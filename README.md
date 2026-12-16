@@ -6,6 +6,7 @@ Tools, links, and fun facts from my streams, so you don't have to dig through th
 
 ## Notes
 
+- [2026-12-16](notes/2026/2026-12-16.md) — Built a Simple Icons review skill that overlays SVGs in Inkscape and measures how much of a difference remains after aligning the icons.
 - [2026-12-15](notes/2026/2026-12-15.md) — Clarified how to group daily notes by project without losing earlier details or links.
 - [2026-12-14](notes/2026/2026-12-14.md) — Added per-session Discord sharing controls in Pi and simplified the Agent Discord Presence setup guide. Fixed summaries after interruptions across four agents and set up GitHub Actions for the Node.js and desktop tests. The Bilibili chat reader now plays ready messages while Fish Audio and Edge TTS generate speech.
 - [2026-12-13](notes/2026/2026-12-13.md) — Added per-viewer name and volume controls to the Bilibili chat reader. Built a ChatGPT desktop plugin for Discord Rich Presence and gave the app the same purple robot icon. Made an Await widget that shows Bambu Lab print progress layer by layer.
