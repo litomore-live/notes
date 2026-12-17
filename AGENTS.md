@@ -18,6 +18,12 @@ When the user asks to record something from a stream, edit `notes/YYYY/YYYY-MM-D
 - Attribute thoughts, feelings, and reasons to the streamer only when the streamer expressed them in their own words. Paraphrase faithfully and preserve any uncertainty. When the conversation establishes only what the streamer chose or did, report just that. An action, its outcome, or the agent's explanation cannot establish the streamer's motive. Ask the streamer if important context is missing. Mention agents when that helps a reader understand or reproduce the work.
 - When mentioning a feature, link to the source that explains it. Use a relevant link shared in the conversation or look up the specific documentation, release note, or original source. If a source cannot be verified, leave the URL out.
 
+## Images
+
+- Store screenshots, diagrams, and other images for a daily note in `notes/YYYY/YYYY-MM-DD/`, beside the matching Markdown file. For example, `notes/2026/2026-12-17.md` uses `notes/2026/2026-12-17/vue.svg`.
+- In daily notes, use descriptive alt text and the image's raw GitHub URL, such as `![Vue logo before and after conversion](https://raw.githubusercontent.com/litomore-live/notes/main/notes/2026/2026-12-17/vue.svg)`.
+- Keep repository covers and social preview images in `covers/repository/`. Use relative paths for these images in the root `README.md`.
+
 ## Example daily notes
 
 ### When the development process is worth sharing
