@@ -6,6 +6,7 @@ Tools, links, and fun facts from my streams, so you don't have to dig through th
 
 ## Notes
 
+- [2026-12-18](notes/2026/2026-12-18.md) — Fixed stretched OpenGraph icons in Firefox.
 - [2026-12-17](notes/2026/2026-12-17.md) — Built and published Singlepath, a browser tool, agent skill and npm package for converting SVG icons to one monochrome path. Used Vue and WeRead to explore how gaps and cutouts preserve details when the colors disappear.
 - [2026-12-16](notes/2026/2026-12-16.md) — Built a Simple Icons review skill that overlays SVGs in Inkscape and measures how much of a difference remains after aligning the icons.
 - [2026-12-15](notes/2026/2026-12-15.md) — Clarified how to group daily notes by project without losing earlier details or links.
