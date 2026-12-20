@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<title id="title">Moving the top dot from 1.25 to 1.30 units inward changes the numbering from clockwise to reading order.</title>
+<rect width="960" height="400" rx="20" fill="#f5f7ff"/>
+<path d="M480 24V376" stroke="#d4ddef" stroke-width="2"/>
+<text x="240" y="44" font-size="28" fill="#17233d" font-weight="bold">Clockwise</text>
+<text x="240" y="77" font-size="20" fill="#46577b" font-weight="normal">1.25 units inward  ·  11.96% radius error</text>
+<polygon points="240 120.75 324.85 137.15 360 222 324.85 306.85 240 342 155.15 306.84 120 222 155.15 137.14" fill="none" stroke="#b8c8f4" stroke-width="4"/>
+<path d="M-4 -6L3 0 -4 6" fill="none" stroke="#315bdb" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(282.43 128.95) rotate(10.94)"/>
+<path d="M-4 -6L3 0 -4 6" fill="none" stroke="#315bdb" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(342.43 179.57) rotate(67.5)"/>
+<path d="M-4 -6L3 0 -4 6" fill="none" stroke="#315bdb" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(342.43 264.43) rotate(112.5)"/>
+<path d="M-4 -6L3 0 -4 6" fill="none" stroke="#315bdb" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(282.43 324.43) rotate(157.5)"/>
+<path d="M-4 -6L3 0 -4 6" fill="none" stroke="#315bdb" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(197.57 324.42) rotate(-157.49)"/>
+<path d="M-4 -6L3 0 -4 6" fill="none" stroke="#315bdb" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(137.57 264.42) rotate(-112.5)"/>
+<path d="M-4 -6L3 0 -4 6" fill="none" stroke="#315bdb" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(137.57 179.57) rotate(-67.5)"/>
+<circle cx="240" cy="120.75" r="21" fill="#17233d" stroke="#ff8427" stroke-width="5"/>
+<text x="240" y="128.75" font-size="23" fill="#ffffff" font-weight="bold">1</text>
+<circle cx="324.85" cy="137.15" r="21" fill="#ffffff" stroke="#315bdb" stroke-width="3"/>
+<text x="324.85" y="145.15" font-size="23" fill="#17233d" font-weight="bold">2</text>
+<circle cx="360" cy="222" r="21" fill="#ffffff" stroke="#315bdb" stroke-width="3"/>
+<text x="360" y="230" font-size="23" fill="#17233d" font-weight="bold">3</text>
+<circle cx="324.85" cy="306.85" r="21" fill="#ffffff" stroke="#315bdb" stroke-width="3"/>
+<text x="324.85" y="314.85" font-size="23" fill="#17233d" font-weight="bold">4</text>
+<circle cx="240" cy="342" r="21" fill="#ffffff" stroke="#315bdb" stroke-width="3"/>
+<text x="240" y="350" font-size="23" fill="#17233d" font-weight="bold">5</text>
+<circle cx="155.15" cy="306.84" r="21" fill="#ffffff" stroke="#315bdb" stroke-width="3"/>
+<text x="155.15" y="314.84" font-size="23" fill="#17233d" font-weight="bold">6</text>
+<circle cx="120" cy="222" r="21" fill="#ffffff" stroke="#315bdb" stroke-width="3"/>
+<text x="120" y="230" font-size="23" fill="#17233d" font-weight="bold">7</text>
+<circle cx="155.15" cy="137.14" r="21" fill="#ffffff" stroke="#315bdb" stroke-width="3"/>
+<text x="155.15" y="145.14" font-size="23" fill="#17233d" font-weight="bold">8</text>
+<text x="720" y="44" font-size="28" fill="#17233d" font-weight="bold">Reading order</text>
+<text x="720" y="77" font-size="20" fill="#46577b" font-weight="normal">1.30 units inward  ·  12.45% radius error</text>
+<rect x="544" y="118.93" width="352" height="26" rx="7" fill="#e2e9ff"/>
+<path d="M562 131.93h316m-7 -6 7 6 -7 6" fill="none" stroke="#315bdb" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="544" y="209" width="352" height="26" rx="7" fill="#e2e9ff"/>
+<path d="M562 222h316m-7 -6 7 6 -7 6" fill="none" stroke="#315bdb" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="544" y="293.85" width="352" height="26" rx="7" fill="#e2e9ff"/>
+<path d="M562 306.85h316m-7 -6 7 6 -7 6" fill="none" stroke="#315bdb" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="544" y="329" width="352" height="26" rx="7" fill="#e2e9ff"/>
+<circle cx="635.15" cy="137.14" r="21" fill="#ffffff" stroke="#315bdb" stroke-width="3"/>
+<text x="635.15" y="145.14" font-size="23" fill="#17233d" font-weight="bold">1</text>
+<circle cx="720" cy="121.5" r="21" fill="#17233d" stroke="#ff8427" stroke-width="5"/>
+<text x="720" y="129.5" font-size="23" fill="#ffffff" font-weight="bold">2</text>
+<circle cx="804.85" cy="137.15" r="21" fill="#ffffff" stroke="#315bdb" stroke-width="3"/>
+<text x="804.85" y="145.15" font-size="23" fill="#17233d" font-weight="bold">3</text>
+<circle cx="600" cy="222" r="21" fill="#ffffff" stroke="#315bdb" stroke-width="3"/>
+<text x="600" y="230" font-size="23" fill="#17233d" font-weight="bold">4</text>
+<circle cx="840" cy="222" r="21" fill="#ffffff" stroke="#315bdb" stroke-width="3"/>
+<text x="840" y="230" font-size="23" fill="#17233d" font-weight="bold">5</text>
+<circle cx="635.15" cy="306.84" r="21" fill="#ffffff" stroke="#315bdb" stroke-width="3"/>
+<text x="635.15" y="314.84" font-size="23" fill="#17233d" font-weight="bold">6</text>
+<circle cx="804.85" cy="306.85" r="21" fill="#ffffff" stroke="#315bdb" stroke-width="3"/>
+<text x="804.85" y="314.85" font-size="23" fill="#17233d" font-weight="bold">7</text>
+<circle cx="720" cy="342" r="21" fill="#ffffff" stroke="#315bdb" stroke-width="3"/>
+<text x="720" y="350" font-size="23" fill="#17233d" font-weight="bold">8</text>
+</svg>
