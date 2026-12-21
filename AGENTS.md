@@ -21,6 +21,8 @@ When the user asks to record something from a stream, edit `notes/YYYY/YYYY-MM-D
 ## Images
 
 - Store screenshots, diagrams, and other images for a daily note in `notes/YYYY/YYYY-MM-DD/`, beside the matching Markdown file. For example, `notes/2026/2026-12-17.md` uses `notes/2026/2026-12-17/vue.svg`.
+- For sharp text and fine details on Retina displays, aim to capture or export raster images at twice their intended display width and height. For example, use a 1600 × 900 image for an 800 × 450 display area. If the source is too small, recapture it or reduce the display size instead of upscaling it.
+- Prefer WebP over PNG for raster images when it reduces file size without visibly softening text or fine details. Try lossless WebP for screenshots. Keep vector artwork as SVG.
 - In daily notes, use descriptive alt text and the image's raw GitHub URL, such as `![Vue logo before and after conversion](https://raw.githubusercontent.com/litomore-live/notes/main/notes/2026/2026-12-17/vue.svg)`.
 - Keep repository covers and social preview images in `covers/repository/`. Use relative paths for these images in the root `README.md`.
 
