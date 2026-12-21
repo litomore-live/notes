@@ -6,6 +6,7 @@ Tools, links, and fun facts from my streams, so you don't have to dig through th
 
 ## Notes
 
+- [2026-12-21](notes/2026/2026-12-21.md) — Compared SVG splitters on 3,478 icons and shipped a Canvas option in Singlepath 0.0.5. Added Google Antigravity to Agent Discord Presence, tested background task status and previewed the logo across six skins.
 - [2026-12-20](notes/2026/2026-12-20.md) — Switched litomore.live translations to DeepSeek Flash with Codex. Added five Agent Discord Presence skins and macOS visibility controls. Singlepath gained a browser API, an Iconify picker, per-area coloring and a shareable sorting animation. Launched Simple Icons Standard, a shared SVG format and toolkit for icons from different libraries.
 - [2026-12-18](notes/2026/2026-12-18.md) — Fixed stretched OpenGraph icons in Firefox.
 - [2026-12-17](notes/2026/2026-12-17.md) — Built and published Singlepath, a browser tool, agent skill and npm package for converting SVG icons to one monochrome path. Used Vue and WeRead to explore how gaps and cutouts preserve details when the colors disappear.

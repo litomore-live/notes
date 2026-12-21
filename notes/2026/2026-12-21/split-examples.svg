@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="478" viewBox="0 0 1000 478" role="img" aria-labelledby="title" font-family="Arial, Helvetica, sans-serif" fill="#192844">
+<title id="title">The square frame and bow tie, before and after each split. Each output path gets its own color.</title>
+<rect width="1000" height="478" rx="22" fill="#f4f6ff"/>
+<path d="M250 26V452M500 26V452M750 26V452M28 263H972" stroke="#d6ddf1" stroke-width="2"/>
+<text x="125" y="49" text-anchor="middle" font-size="25" font-weight="bold" fill="#192844">Input</text>
+<text x="375" y="49" text-anchor="middle" font-size="25" font-weight="bold" fill="#192844">npm 0.1.1</text>
+<text x="625" y="49" text-anchor="middle" font-size="25" font-weight="bold" fill="#192844">GitHub 339a8f9</text>
+<text x="875" y="49" text-anchor="middle" font-size="25" font-weight="bold" fill="#192844">Singlepath</text>
+<path fill="#192844" transform="translate(65 83) scale(5)" d="M0 0H24V24H0ZM4 4V20H20V4Z"/>
+<text x="125" y="239" text-anchor="middle" font-size="23" font-weight="normal" fill="#495e80">Square frame</text>
+<path fill="#5553ce" transform="translate(315 83) scale(5)" d="M0 0H24V24H0z"/>
+<text x="375" y="239" text-anchor="middle" font-size="23" font-weight="normal" fill="#495e80">1 path</text>
+<rect x="565" y="83" width="120" height="120" rx="4" fill="none" stroke="#b9c3de" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="625" y="154" text-anchor="middle" font-size="34" font-weight="bold" fill="#495e80">[ ]</text>
+<text x="625" y="239" text-anchor="middle" font-size="23" font-weight="normal" fill="#495e80">0 paths</text>
+<path fill="#5553ce" transform="translate(815 83) scale(5)" d="M24 0L24 24L0 24L0 0L24 0ZM4 20L20 20L20 4L4 4L4 20Z"/>
+<text x="875" y="239" text-anchor="middle" font-size="23" font-weight="normal" fill="#495e80">1 path</text>
+<path fill="#192844" transform="translate(65 284) scale(5)" d="M0 0L24 24H0L24 0Z"/>
+<text x="125" y="440" text-anchor="middle" font-size="23" font-weight="normal" fill="#495e80">Bow tie</text>
+<rect x="315" y="284" width="120" height="120" rx="4" fill="none" stroke="#b9c3de" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="375" y="355" text-anchor="middle" font-size="34" font-weight="bold" fill="#495e80">[ ]</text>
+<text x="375" y="440" text-anchor="middle" font-size="23" font-weight="normal" fill="#495e80">0 paths</text>
+<path fill="#5553ce" transform="translate(565 284) scale(5)" d="M0 0L24 24H0L24 0Z"/>
+<text x="625" y="440" text-anchor="middle" font-size="23" font-weight="normal" fill="#495e80">1 path</text>
+<path fill="#5553ce" transform="translate(815 284) scale(5)" d="M12 12L0 0L24 0L12 12Z"/>
+<path fill="#ee692f" transform="translate(815 284) scale(5)" d="M12 12L24 24L0 24L12 12Z"/>
+<text x="875" y="440" text-anchor="middle" font-size="23" font-weight="normal" fill="#495e80">2 paths</text>
+</svg>
