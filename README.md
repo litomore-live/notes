@@ -6,7 +6,7 @@ Tools, links, and fun facts from my streams, so you don't have to dig through th
 
 ## Notes
 
-- [2026-12-23](notes/2026/2026-12-23.md) — Patched Kitty to measure glyphs and built a 64-column spaceship with a replaceable engine. After feedback from Kitty's maintainer, I tried the Go logo in stock Kitty with Simple Icons Code, OSC 66 and Zsh's `%G`.
+- [2026-12-23](notes/2026/2026-12-23.md) — Patched Kitty to measure glyphs and built a 64-column spaceship with a replaceable engine. Tried Go in stock Kitty with Simple Icons Code, OSC 66 and Zsh's `%G`. Built a Ratatui widget for Kitty and the browser to compare measured widths with the font's suggestions.
 - [2026-12-22](notes/2026/2026-12-22.md) — Shipped Singlepath 0.0.7 with Mixed, a region editor and editable conversion plans. The new Launch example uses Cutout for the rocket window and Gap between the flames.
 - [2026-12-21](notes/2026/2026-12-21.md) — Compared SVG splitters on 3,478 icons and shipped a Canvas option in Singlepath 0.0.5. Singlepath 0.0.6 picks a monochrome strategy automatically and groups split areas by opening. Added Google Antigravity to Agent Discord Presence, tested background task status and previewed the logo across six skins.
 - [2026-12-20](notes/2026/2026-12-20.md) — Switched litomore.live translations to DeepSeek Flash with Codex. Added five Agent Discord Presence skins and macOS visibility controls. Singlepath gained a browser API, an Iconify picker, per-area coloring and a shareable sorting animation. Launched Simple Icons Standard, a shared SVG format and toolkit for icons from different libraries.
