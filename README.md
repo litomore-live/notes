@@ -6,6 +6,7 @@ Tools, links, and fun facts from my streams, so you don't have to dig through th
 
 ## Notes
 
+- [2026-12-24](notes/2026/2026-12-24.md) — Shipped Singlepath 0.0.8. Mixed can now cut out a ladybug's six spots and separate its wings with a gap, all in one connected region.
 - [2026-12-23](notes/2026/2026-12-23.md) — Patched Kitty to measure glyphs and built a 64-column spaceship with a replaceable engine. Tried Go in stock Kitty with Simple Icons Code, OSC 66 and Zsh's `%G`. Built a Ratatui widget for Kitty and the browser to compare measured widths with the font's suggestions.
 - [2026-12-22](notes/2026/2026-12-22.md) — Shipped Singlepath 0.0.7 with Mixed, a region editor and editable conversion plans. The new Launch example uses Cutout for the rocket window and Gap between the flames.
 - [2026-12-21](notes/2026/2026-12-21.md) — Compared SVG splitters on 3,478 icons and shipped a Canvas option in Singlepath 0.0.5. Singlepath 0.0.6 picks a monochrome strategy automatically and groups split areas by opening. Added Google Antigravity to Agent Discord Presence, tested background task status and previewed the logo across six skins.
