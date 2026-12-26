@@ -6,6 +6,7 @@ Tools, links, and fun facts from my streams, so you don't have to dig through th
 
 ## Notes
 
+- [2026-12-25](notes/2026/2026-12-25.md) — Added searchable local chat history, viewer avatars and profile links, optional share announcements, and automated plugin and bridge tests to my Bilibili chat reader.
 - [2026-12-24](notes/2026/2026-12-24.md) — Shipped Singlepath 0.0.8. Mixed can now cut out a ladybug's six spots and separate its wings with a gap, all in one connected region.
 - [2026-12-23](notes/2026/2026-12-23.md) — Patched Kitty to measure glyphs and built a 64-column spaceship with a replaceable engine. Tried Go in stock Kitty with Simple Icons Code, OSC 66 and Zsh's `%G`. Built a Ratatui widget for Kitty and the browser to compare measured widths with the font's suggestions.
 - [2026-12-22](notes/2026/2026-12-22.md) — Shipped Singlepath 0.0.7 with Mixed, a region editor and editable conversion plans. The new Launch example uses Cutout for the rocket window and Gap between the flames.
