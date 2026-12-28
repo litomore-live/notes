@@ -6,6 +6,7 @@ Tools, links, and fun facts from my streams, so you don't have to dig through th
 
 ## Notes
 
+- [2026-12-28](notes/2026/2026-12-28.md) — Compared two layouts for Kando's icon picker and kept the centered dialog. Reworked Raycast's Word Count with `Intl.Segmenter` and tried two more Node.js built-ins for terminal output and command-line arguments.
 - [2026-12-27](notes/2026/2026-12-27.md) — Opened a PR to replace hardcoded traffic figures in the Shields.io README and Donate page with three monthly badges.
 - [2026-12-26](notes/2026/2026-12-26.md) — Refactored Shields.io's badge spacing and shared layout, and tried two experimental styles: Aura and Liquid Glass.
 - [2026-12-25](notes/2026/2026-12-25.md) — Added searchable local chat history, viewer avatars and profile links, optional share announcements, and automated plugin and bridge tests to my Bilibili chat reader.

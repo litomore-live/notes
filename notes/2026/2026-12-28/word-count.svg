@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="412" viewBox="0 0 940 412" role="img" aria-labelledby="title desc">
+  <title id="title">Four ways to count 你好，世界！</title>
+  <desc id="desc">The six characters include a comma and an exclamation mark. The four Chinese letters form two words, 你好 and 世界. The whole line is one sentence.</desc>
+  <rect width="940" height="412" rx="22" fill="#f5f7ff"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="#192844">
+    <g font-size="26">
+      <text x="90" y="80">characters</text>
+      <text x="90" y="174">letters</text>
+      <text x="90" y="268">words</text>
+      <text x="90" y="362">sentence</text>
+    </g>
+    <g font-size="46" text-anchor="middle">
+      <text x="52" y="88" fill="#3451cf">6</text>
+      <text x="52" y="182" fill="#047567">4</text>
+      <text x="52" y="276" fill="#ab461a">2</text>
+      <text x="52" y="370" fill="#6e3dba">1</text>
+    </g>
+  </g>
+  <g transform="translate(254 34)" font-size="35" font-weight="600" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle">
+    <g fill="#dce4ff">
+      <rect width="98" height="72" rx="12"/>
+      <rect x="110" width="98" height="72" rx="12"/>
+      <rect x="220" width="98" height="72" rx="12"/>
+      <rect x="330" width="98" height="72" rx="12"/>
+      <rect x="440" width="98" height="72" rx="12"/>
+      <rect x="550" width="98" height="72" rx="12"/>
+    </g>
+    <g fill="#253d9b">
+      <text x="49" y="48">你</text>
+      <text x="159" y="48">好</text>
+      <text x="269" y="48">，</text>
+      <text x="379" y="48">世</text>
+      <text x="489" y="48">界</text>
+      <text x="599" y="48">！</text>
+    </g>
+    <g transform="translate(0 94)">
+      <g fill="#ccf2e8">
+        <rect width="98" height="72" rx="12"/>
+        <rect x="110" width="98" height="72" rx="12"/>
+        <rect x="330" width="98" height="72" rx="12"/>
+        <rect x="440" width="98" height="72" rx="12"/>
+      </g>
+      <g fill="#085e54">
+        <text x="49" y="48">你</text>
+        <text x="159" y="48">好</text>
+        <text x="379" y="48">世</text>
+        <text x="489" y="48">界</text>
+      </g>
+    </g>
+    <g transform="translate(0 188)" fill="#ffdfc8">
+      <rect width="208" height="72" rx="12"/>
+      <rect x="330" width="208" height="72" rx="12"/>
+      <text x="104" y="48" fill="#883813">你好</text>
+      <text x="434" y="48" fill="#883813">世界</text>
+    </g>
+    <g stroke="#c7cde1" stroke-width="2" stroke-dasharray="5 6" fill="none">
+      <rect x="220" y="94" width="98" height="72" rx="12"/>
+      <rect x="550" y="94" width="98" height="72" rx="12"/>
+      <rect x="220" y="188" width="98" height="72" rx="12"/>
+      <rect x="550" y="188" width="98" height="72" rx="12"/>
+    </g>
+    <g transform="translate(0 282)">
+      <rect width="648" height="72" rx="12" fill="#e9ddff"/>
+      <text x="324" y="48" fill="#542798">你好，世界！</text>
+    </g>
+  </g>
+</svg>
