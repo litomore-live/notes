@@ -6,7 +6,7 @@ Tools, links, and fun facts from my streams, so you don't have to dig through th
 
 ## Notes
 
-- [2026-12-30](notes/2026/2026-12-30.md) — Built a browser tool to align Simple Icons with a text font or merge the two. Compared three widths for Go and capped the AMG wordmark at seven terminal cells.
+- [2026-12-30](notes/2026/2026-12-30.md) — Built a browser tool to align Simple Icons with a text font or merge the two. Compared three widths for Go and capped AMG at seven cells. Added `SIFM` so apps can look up icons by slug and calculate terminal widths from the font.
 - [2026-12-29](notes/2026/2026-12-29.md) — Added eight speech providers to my Bilibili chat reader, compared usage for short messages and gave each service its own voice controls. The reader now logs why announcements fail and picks up proxy settings automatically.
 - [2026-12-28](notes/2026/2026-12-28.md) — Compared two layouts for Kando's icon picker and kept the centered dialog. Reworked Raycast's Word Count with `Intl.Segmenter` and tried two more Node.js built-ins for terminal output and command-line arguments.
 - [2026-12-27](notes/2026/2026-12-27.md) — Opened a PR to replace hardcoded traffic figures in the Shields.io README and Donate page with three monthly badges.
