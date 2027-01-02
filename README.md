@@ -6,6 +6,7 @@ Tools, links, and fun facts from my streams, so you don't have to dig through th
 
 ## Notes
 
+- [2027-01-01](notes/2027/2027-01-01.md) — Added a GitHub repository polishing skill and reduced the Daily Skills README banner size by 74%.
 - [2026-12-31](notes/2026/2026-12-31.md) — Added a font-free OSC 66 test, fixed CDN request paths, planned color previews for Kando's icon picker and updated LitoMore Daily Skills.
 - [2026-12-30](notes/2026/2026-12-30.md) — Built a browser font generator with `SIFM` metadata, a native macOS chat reader, more stable note URLs and incremental translations, and proposed replacing Libraries.io dependent counts with ecosyste.ms.
 - [2026-12-29](notes/2026/2026-12-29.md) — Added eight speech providers to my Bilibili chat reader, compared usage for short messages and gave each service its own voice controls. The reader now logs why announcements fail and picks up proxy settings automatically.
