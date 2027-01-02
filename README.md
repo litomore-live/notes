@@ -13,6 +13,12 @@ Tools, links, and fun facts from my streams, so you don't have to dig through th
 - [2026-12-28](notes/2026/2026-12-28.md) — Compared two layouts for Kando's icon picker and kept the centered dialog. Reworked Raycast's Word Count with `Intl.Segmenter` and tried two more Node.js built-ins for terminal output and command-line arguments.
 - [2026-12-27](notes/2026/2026-12-27.md) — Opened a PR to replace hardcoded traffic figures in the Shields.io README and Donate page with three monthly badges.
 - [2026-12-26](notes/2026/2026-12-26.md) — Refactored Shields.io's badge spacing and shared layout, and tried two experimental styles: Aura and Liquid Glass.
+
+### Earlier notes
+
+<details>
+<summary>December 2026</summary>
+
 - [2026-12-25](notes/2026/2026-12-25.md) — Added searchable local chat history, viewer avatars and profile links, optional share announcements, and automated plugin and bridge tests to my Bilibili chat reader.
 - [2026-12-24](notes/2026/2026-12-24.md) — Shipped Singlepath 0.0.8. Mixed can now cut out a ladybug's six spots and separate its wings with a gap, all in one connected region.
 - [2026-12-23](notes/2026/2026-12-23.md) — Patched Kitty to measure glyphs and built a 64-column spaceship with a replaceable engine. Tried Go in stock Kitty with Simple Icons Code, OSC 66 and Zsh's `%G`. Built a Ratatui widget for Kitty and the browser to compare measured widths with the font's suggestions.
@@ -33,6 +39,8 @@ Tools, links, and fun facts from my streams, so you don't have to dig through th
 - [2026-12-05](notes/2026/2026-12-05.md) — Reviewed Kando's CLI logging and added Bilibili chat voice selection, locks, and SQLite storage. Moved the picker and notes to litomore.live with sharing cards and a language menu. Set up incremental Copilot translations and bilingual note summaries.
 - [2026-12-04](notes/2026/2026-12-04.md) — Traced why a Shields dependency update credited the merge queue bot and proposed using the GitHub Actions bot as the commit author for Simple Icons updates. Weighed removing `pull_request_target` from DangerJS while keeping warnings visible to reviewers.
 - [2026-12-03](notes/2026/2026-12-03.md) — Reorganized the LitoMore Live GitHub homepage and started daily stream notes, shared reusable artwork and a stream cover guide, and proposed retiring PR label automation in Simple Icons. Bilibili chat gained 13 Edge TTS voices, shorter pauses between voices on macOS, custom readings for names and messages, and automatic reconnection after sleep.
+
+</details>
 
 ## License
 

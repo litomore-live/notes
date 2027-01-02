@@ -7,7 +7,8 @@ When the user asks to record something from a stream, edit `notes/YYYY/YYYY-MM-D
 
 - Create the year directory and daily file as needed. Start a new file with `# YYYY-MM-DD`.
 - Whenever you create a daily note, add a relative Markdown link to it under `## Notes` in the root `README.md`. Use the stream date as the link text, for example `[2026-12-03](notes/2026/2026-12-03.md)`.
-- Sort the entries under `## Notes` by stream date, newest first.
+- Sort the entries under `## Notes` by stream date, newest first. Keep the seven most recent notes visible, even across months or years.
+- Group the remaining notes under `### Earlier notes` by month, newest month first. Use one collapsed `<details>` block per month with a summary such as `<summary>December 2026</summary>`. Leave a blank line before and after each Markdown list. List each note only once.
 - Follow the date link with a brief summary of the full daily note. When the stream covers several main topics, mention each in a short phrase and group related items where helpful. Whenever you edit a daily note, review its README summary and update it if the main topics or takeaways have changed.
 - Write as if the streamer were sharing the work with someone who missed the stream. Use `##` headings for the day's main topics. Keep changes that contribute to the same feature or solve the same problem together, even when the work spans several commits or agent sessions.
 - Read the full daily note before editing it. Work new details into the matching section and broaden its heading if needed. Before adding a new main topic, review the whole outline. If the stream now covers several projects, group related `##` sections from the same project under one descriptive `##` heading and turn their headings into `###` subheadings. Give work from the same commit or session separate `##` headings only when the stories stand on their own.
